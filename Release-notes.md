@@ -1,21 +1,21 @@
 
 ## GDemo V2.1.4
-### Enhancements
+#### Enhancements
 + new dashboard
 
 
-### Bug fixes
+#### Bug fixes
 + optimize this
 + new color
 
 ***
 
 ## GDemo V2.1.3
-### Enhancements
+#### Enhancements
 + Added that this and then
 + New that this and then
 
-### Bug fixes
+#### Bug fixes
 + Fixed it 
 + Removed those
 
